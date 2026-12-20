@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: subject-line shape kept, reporter plainly at fault.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'Bug: app forgot my password, my dignity, and why I opened it — reporter may have typed all three into the search bar at 3 a.m.';
