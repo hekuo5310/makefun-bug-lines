@@ -8,6 +8,11 @@ const entry =
   'Bug: app forgot my password, my dignity, and why I opened it — ' +
   'reporter may have typed all three into the search bar at 3 a.m.';
 
+// Draft notes: the line is written as a ticket subject, so it opens
+// with the bug label and keeps the confession in the same breath.
+// Password, dignity and purpose escalate from practical to personal,
+// and the 3 a.m. search bar explains how all three went missing
+// without needing a second sentence.
 // Gate cap for this bounty: 200 characters.
 const cap = 200;
 if ([...entry].length > cap) {
